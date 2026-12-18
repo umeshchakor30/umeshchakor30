@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Umesh Raghunath Chakor
+# 👋 Hi, I'm Umesh Chakor
 
 ### `Full Stack Developer` · `React.js` · `Node.js` · `Technical Lead`
 
